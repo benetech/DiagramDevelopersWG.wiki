@@ -6,8 +6,8 @@ Feel free to use this wiki and create new pages for projects your team is workin
 Any [[Meeting Minutes]] should be recorded here.
 
 # DIAGRAM-developers Sub-Committee Pages
-[[Add your sub committee here]]
-[[And so on]]
+* [[Add your sub committee here]]
+* [[And so on]]
 
 
 
