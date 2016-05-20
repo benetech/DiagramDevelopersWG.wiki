@@ -2,6 +2,9 @@ Welcome to the DiagramCodeRepository wiki!
 
 Feel free to use this wiki and create new pages for projects your team is working on.
 
+# Charter
+Here is the [[Charter]] for this Working Group
+
 # Meetings
 Any [[Meeting Minutes]] should be recorded here.
 
