@@ -1,5 +1,7 @@
 ﻿#Possible Members
-Sina Bahram, Prime Access Consulting, sina@sinabahram.com
+| Name | Affiliation | email |
+| --- | --- | --- |
+| Sina Bahram | Prime Access Consulting | sina@sinabahram.com |
 Neil Soiffer, Design Science, soiffer@alum.mit.edu
 Kyle Keane, Wolfram, kylek@wolfram.com
 Daniel Weck, Readium/DAISY, daniel.weck@gmail.com
