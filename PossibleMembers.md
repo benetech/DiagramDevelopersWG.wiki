@@ -22,5 +22,5 @@
 | Mohit Agarwal (worked on Readium on Benetech’s behalf) | Google | mohit.agarwal019@gmail.com |
 | Jeff Klingner (consulted for HRP) | Google | jeff@hrdag.org |
 | Raphael Kaplan (previous employee of Benetech / HRP) | Google | me@rafe.net |
-| Gerardo Capiel | gcapiel@alum.mit.edu |
+| Gerardo Capiel | Previously Benetech | gcapiel@alum.mit.edu |
 | Douglas Turner | Mozilla | dougt@mozilla.com |
