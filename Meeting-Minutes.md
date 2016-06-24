@@ -1,3 +1,3 @@
 # DIAGRAM-developers Meeting Minutes
 
-* [[developersWG - date to be determined]] Initial Meeting
+* [[developersWG - 06.24.2016]] Initial Meeting
