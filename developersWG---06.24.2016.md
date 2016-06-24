@@ -81,8 +81,10 @@ Reading/Writing we have a working solution for exploration, but not for writing
 
 Neil: Pearson solution demoed at CSUN using Braille, generate braille, or type braille and turned into math.  solution that is targeted to braille users Nemeth Braille.  editing itself (it does have speech output, NVDA was speaking: Neil no it doesn’t do that yet)
 GH - Alabama partner, waves (JS version of it limited version in DIAGRAM sight and open source version there) 
-URL for that:
- a11y of typing and editing and hear what you are typing in and using math speak hear what was spoken.  constrained as an editor lower grade algebra, but didn't 
+
+URL: http://diagramcenter.org/accessible-math-tools-tips-and-training.html#waves
+
+a11y of typing and editing and hear what you are typing in and using math speak hear what was spoken.  constrained as an editor lower grade algebra, but didn't 
  
 WIRIS editor and they can generate speech out of it, but it does produce some speech, it is accessible and full editor, but not a fan of navigation/speech but also has hand written input.  I asked John G. but he wrote a math equation as well as I could as well.  very interesting demo
 
@@ -157,4 +159,3 @@ Anh: Thanks everyone for this very meaty discussion, I can't wait to see what yo
 Charles: Please send me your github accounts and any suggestions you have for other developers that you feel may have time to contribute to this group.  charlesl@benetech.org
 
  
-
