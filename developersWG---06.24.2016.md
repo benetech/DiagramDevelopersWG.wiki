@@ -70,11 +70,12 @@ Design patterns for a11y widgets that might be a good place to explore here and 
 Design patterns for Widgets.
 consumption : math (graphics visualization) Reading / accessing of materials then synthesizing of those materials.  Does anyone know JAWS or NVDA in an interactive format for Screen Readers.
 
-Alan: no rest said yes.
+Alan: no
+The rest of the group said yes.
 
 If we take that as a solution on the reading side.  Where is the state of accessible synthesis.
 Persons work on a11y math editor.
-Josh: syntheses writing bath right?
+Josh: syntheses writing, both right?
 Yes
 
 Reading/Writing we have a working solution for exploration, but not for writing
