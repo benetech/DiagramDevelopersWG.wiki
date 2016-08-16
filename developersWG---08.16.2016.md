@@ -39,3 +39,5 @@ Regrets: Joshua Miele, Geoff Freed, Peter Krautzberger, Daniel Weck
     * Speech Rule Engine for MathML (Volker’s work continued from the math Sprint at CSUN.)
 
 8 Other topics
+
+## Discussion
