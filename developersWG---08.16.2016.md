@@ -49,6 +49,11 @@ Minutes Approved:Bruce Walker
 Alan: Major browsers are starting to include the new Web Speech API
 
 Gerardo: mentioned that Firefox is including this.
+Gerardo: Mentions a Google Summer of code Project:  It was not our project, but I lobbied Eitan Isaacson to add it to their project list. 
+
+Gerardo: (added some URLs after meeting)
+* https://wiki.mozilla.org/Community:SummerOfCode14#Accessibility
+* http://yesitsyash.blogspot.in/search/label/google%20summer%20of%20code
 
 Charles: I found these relevant URL after the meeting which show not only Speech Syntheses but Speech Recognition APIs as well:
 * https://hacks.mozilla.org/2016/01/firefox-and-the-web-speech-api/
