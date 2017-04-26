@@ -159,7 +159,7 @@ Sina: The latest on Volker is the conversation with Jamie about embedding the br
 
 ### Math in EPUB (Neil Soiffer Lead)
 
-	We added an PNG image of math with Alttext from mathML cloud then added the mathML after the image, and used CSS to hide the mathML offscreen.  This seemed to work when we extract the xhtml out from the EPUB and loaded this in a web browser, but the EPUB in various readers usually spoke both the Alt Text and then Spoke the MathML.  We did find Lucifox a FireFox plugin that could read EPUB books in FireFox, this would highlight the image and speak the alt text (even though it was supposedly hidden) and then if you move to the next element would visually put a small box on the top right of the image where it would speak the mathML and then you could enter in the mathML if you wanted to navigate it.
+We added an PNG image of math with Alttext from mathML cloud then added the mathML after the image, and used CSS to hide the mathML offscreen.  This seemed to work when we extract the xhtml out from the EPUB and loaded this in a web browser, but the EPUB in various readers usually spoke both the Alt Text and then Spoke the MathML.  We did find Lucifox a FireFox plugin that could read EPUB books in FireFox, this would highlight the image and speak the alt text (even though it was supposedly hidden) and then if you move to the next element would visually put a small box on the top right of the image where it would speak the mathML and then you could enter in the mathML if you wanted to navigate it.
 
 Charles: The one Neil and I worked on was showing MathML in an EPUB and some of the inconsistencies with double speaking of alt text. And we found a plugin, Lucifox, which can open up EPUBs and has some MathML support. 
 
