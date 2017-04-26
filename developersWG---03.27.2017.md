@@ -1,4 +1,4 @@
-# Developers WG Meeting 3/27
+# Developers WG Meeting 3/27/2017
 
 # Attendees
 Present: Doug, Tara Courchaine, Glinda Hill, Derek Riemer, Marisa DeMeglio, John Gardner, Sina Bahram, Neil Soiffer, Charles LaPierre, Sue-Ann Ma, Jessie Greenberg, Amaya Webster, Bruce Walker, Kyle Keane
