@@ -7,7 +7,7 @@
 * Derek Riemer - Student: University of Colorado
 * Gerardo Capiel - Google: Product Management Director - Consumer Payments
 * Kyle Keane - Wolfram: Consultant
-* Alan Harnum - OCAD UNIVERSITY: SENIOR INCLUSIVE DEVELOPER
+* Alan Harnum - OCAD University: Senior Inclusive Developer
 * Jesse Greenberg - University of Colorado: Developer
 * Marisa DeMeglio - DAISY: Developer
 * Mario Konecki - University of Zagreb: Assistant professor and special advisor to the rector
