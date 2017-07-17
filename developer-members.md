@@ -25,10 +25,10 @@
 * Kim Chungho
 * David Bolter
 * Cary Supalo
-* Andreas Stefik
+* Andreas Steif
+* Doug Schepers
 
 ## Benetech Staff
 * Charles LaPierre - Technical Lead DIAGRAM and Born Accessible
 * Amaya Webster - Project Manager, Benetech Labs
 * Sue-Ann Ma - Senior Product Manager, Benetech Labs
-
