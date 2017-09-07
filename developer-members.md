@@ -14,7 +14,6 @@
 * Volker Sorge
 * Daniel Weck
 * Joshua Miele
-* Peter Krautzberger
 * John Gardner
 * Jeff Klinger
 * James Teh
