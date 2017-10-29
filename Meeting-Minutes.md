@@ -4,3 +4,4 @@
 * [[developersWG - 08.16.2016]]
 * [[developersWG - 12.03.2016]]
 * [[developersWG - 03.27.2017]]
+* [[developersWG - 09.18.2017]]
