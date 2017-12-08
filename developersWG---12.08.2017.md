@@ -47,7 +47,7 @@ Neil: 4 years ago part of group design standards (NIMAS) for print book and Pear
 
 Sina: Charles to copy of book. Snipit of book from Derek R.
 
-Drag and Drop Update
+## Drag and Drop Update
 
 Sina: Jason, Jesse, Jason, categorizing, using touch or keyboard with different drag and drop behavior there is a google sheet which enumerates these examples 
 Easy/medium / hard and URLs to solutions in the wild, IOS11 has some new advance D&D features. 
