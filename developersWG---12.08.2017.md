@@ -20,7 +20,7 @@ Doug, Richard, Amaya
 
 # Action Items:
 
-1.	Charles/Neil to reach out again to Readium to fix this issue.
+1.	Charles/Neil to reach out again to Readium to fix this issue with Readium’s MathJax implementation.
 2.	Sina: to check aria details latest specification to see if this will meet our immediate needs on visibility of the extended descriptions linked to.
 3.	Jesse to finish filling out the Drag and Drop Google Sheet with Phet Examples.
 4.	Sina will ask around if there is some corpus that has a thesaurus of simple elementary words and their complex counterparts which can be used in word simplification.
