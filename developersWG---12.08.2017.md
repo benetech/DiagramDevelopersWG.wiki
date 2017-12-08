@@ -26,8 +26,8 @@ Doug, Richard, Amaya
 4.	Sina will ask around if there is some corpus that has a thesaurus of simple elementary words and their complex counterparts which can be used in word simplification.
 5.	Charles to get the accessible Bar chart example from Doug.
 6.	Sina to get Charles his Bookmarklet that strips out all images from a page and replaces them inline with its alttext.
-ACTION: Neil to finish the code cleanup and give Charles the “Lean Math Editor” code to add to our Code repo.
-Charles: ACTION: Charles get Sina a demo of the a11y output from one of those simulations.
+7.	Neil to finish the code cleanup and give Charles the “Lean Math Editor” code to add to our Code repo.
+8.	Charles get Sina a demo of the a11y output from one of those simulations.
 
 # Minutes:
 
