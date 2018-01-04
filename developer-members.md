@@ -22,7 +22,6 @@
 * Bruce Walker
 * Melissa Malzkuhn
 * Kim Chungho
-* David Bolter
 * Cary Supalo
 * Andreas Steif
 * Doug Schepers
