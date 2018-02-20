@@ -5,7 +5,7 @@ Charles, Amaya, Sue-Ann, Jason, Neil, Tara, Jesse, Richard, Bruce, Sina, Doug, G
 ## Regrets: 
 Mario
 
-## Action Items from This meeting
+## Action Items from this meeting
 
 * Charles: to schedule a meeting that Doug suggested "prototype things rapidly in a browser extension: talking about the possibility of browser extension as At readers" 
 * Sina: to get Charles his Bookmarklet that strips out all images from a page and replaces them in-line with its alt-text
