@@ -5,6 +5,17 @@ Charles, Amaya, Sue-Ann, Jason, Neil, Tara, Jesse, Richard, Bruce, Sina, Doug, G
 ## Regrets: 
 Mario
 
+## Action Items from This meeting
+
+* Charles: to schedule a meeting that Doug suggested "prototype things rapidly in a browser extension: talking about the possibility of browser extension as At readers" 
+* Sina: to get Charles his Bookmarklet that strips out all images from a page and replaces them in-line with its alt-text
+* Charles:  I will send out an email to John Gardner and copy Sina/Neil to find out who is working on the code cleanup of “Lean Math Editor”
+* Charles: Schedule follow-up meeting with Sina on SONAR accessible simulations development system.
+* Charles: Check the Drag & Drop spreadsheet miss-classification "wescheme editor application is listed as simple"
+* Jason: Drag and Drop examples from Fluid Project to be brought into our spreadsheet
+* Charles: Schedule a followup meeting with Sina & Neil on WebReaders handling of reading MathML in EPUBs from Bookshare
+* Doug: Send out some details/specifications of what his new 3D Laser cutter can do.
+
 ## Action Items from Last meeting
 
 * Charles/Neil to reach out again to Readium to fix this issue with Readium’s MathJax implementation. 
@@ -38,7 +49,7 @@ Neil- I have seen things that say “this is too complicated”
 
 Clayton - - people might have seen work by Ginny Reddish. They simplified a model lease f and one of the things they did was replace the term security deposit with language that they thought people would understand, and they were totally wrong. People interested in model leases know what that means, so it made it harder to understand. So illustrates Jason’s point about the importance of context. 
 
-Sina - I also thing that Clayton, my gut tells me this problem is not solvable without the personalization piece and the one output simplifier won’t get far. And we need to allow some level of nob. 
+Sina - I also think that Clayton, my gut tells me this problem is not solvable without the personalization piece and the one output simplifier won’t get far. And we need to allow some level of knob to adjust. 
 
 Clayton - I think you’re right and it’s a deep project, but one we should be thinking about. 
 
@@ -137,7 +148,7 @@ HTML Fallback in Readium
 CSS Fallback in Readium
 
 In Bookshares WebReader 
-Since it is an older version of readium I expect there will be problems since there won’t be any Javascript present.
+Since it is an older version of Readium I expect there will be problems since there won’t be any Javascript present.
 
 Sina - so do we need to revisit the compatibility matrix?
 
