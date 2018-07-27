@@ -29,3 +29,13 @@ The results will be included on epub test.org and possibly math support finder.
 **4. CodeSprint Update and Next Steps**
 
 **5. Next Year's Code Sprint Location / Logistics / Themes etc.**
+
+Y4 starts in Sept.
+
+(2 1/2 day event) 
+
+Bruce Walker (George Tech Code Sprint
+
+East Coast (ETS)
+
+WebAIM Conference? (Volker)?
