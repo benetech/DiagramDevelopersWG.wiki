@@ -23,6 +23,9 @@ Both will be released to the 50 testers DAISY has procured, and testing will sta
 The results will be included on epub test.org and possibly math support finder.
 
 **2. Math coloring algorithm to help Dyslexic (from CodeSprint discussions)**
+
 **3. Next Steps Speech to Math (from CodeSprint inviting Arno to join the discussion)**
+
 **4. CodeSprint Update and Next Steps**
+
 **5. Next Year's Code Sprint Location / Logistics / Themes etc.**
