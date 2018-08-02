@@ -14,9 +14,8 @@ Here is the [[Charter]] for this Working Group
 # Meetings
 Any [[Meeting Minutes]] should be recorded here.
 
-# DIAGRAM-developers Sub-Committee Pages
-* [[Add your sub committee here]]
-* [[And so on]]
+# Code Sprints
+* [[2018]]
 
 
 
