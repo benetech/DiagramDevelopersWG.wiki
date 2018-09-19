@@ -1,10 +1,7 @@
 # Developers Minutes July 31, 2018
 
 # Participants
-
-Charles, Sina, Neil, Jason, Richard 
-
-# Regrets
+Charles, Sina, Neil, Jason, Richard, Tara  
 
 # Agenda
 
@@ -14,6 +11,14 @@ Charles, Sina, Neil, Jason, Richard
 4. CodeSprint Update and Next Steps
 5. Next Year's Code Sprint Location / Logistics / Themes etc.
 
+# Chat Message
+
+* Richard Posted, Book Title: [Dyslexia and Mathematics](https://books.google.com/books?id=875VD5ii8bkC&amp;lpg=PR7&amp;ots=c2kjI_q-Ni&amp;dq=dyslexia%20in%20reading%20mathematics&amp;lr&amp;pg=PR4#v=onepage&amp;q=dyslexia%20in%20reading%20mathematics&amp;f=false)  
+
+# Zoom Recording
+
+Here is the [audio Zoom Recording from our meeting](https://benetech.zoom.us/recording/share/CIzSe9_GwfizUKinIGBHZfFQzmabFlNKir2DvcndtuewIumekTziMw)
+
 # Discussion
 
 **1. Status Update on Extended Image Descriptions and Accessible Math EPUB Textbooks**
@@ -21,6 +26,9 @@ extended descriptions test book was reviewed in last TIES+DIAGRAM call and it wa
 The MathML test book is in final edits
 Both will be released to the 50 testers DAISY has procured, and testing will start on August 8th.
 The results will be included on epub test.org and possibly math support finder.
+
+
+`NOTE: this meeting was recorded and this is an automatically generated transcript of what was spoken with some minor editing, this is still a work in progress`
 
 **2. Math coloring algorithm to help Dyslexic (from CodeSprint discussions)**
 
