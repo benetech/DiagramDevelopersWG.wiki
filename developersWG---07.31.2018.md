@@ -1,7 +1,7 @@
 # Developers Minutes July 31, 2018
 
 # Participants
-Charles, Sina, Neil, Jason, Richard, Tara  
+Charles, Sina, Neil, Jason, Richard, Tara, Glinda  
 
 # Agenda
 
