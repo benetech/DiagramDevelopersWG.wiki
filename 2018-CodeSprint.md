@@ -52,7 +52,7 @@ Universally designed method to add either short descriptions and or extended des
 -----------------
 
 ## Interactives Simulations
-
+* Michael J Kauzmann (lead)
 * [Interactives Simulations GitHub Repo](https://github.com/diagram-codesprint/2018-interactives)
 * [Interactives Simulations Demo](https://diagram-codesprint.github.io/2018-interactives/listbox/listbox.html)
 
