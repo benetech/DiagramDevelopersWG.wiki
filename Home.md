@@ -15,7 +15,7 @@ Here is the [[Charter]] for this Working Group
 Any [[Meeting Minutes]] should be recorded here.
 
 # Code Sprints
-* [[2018]]
+* [[2018 CodeSprint]]
 
 
 
