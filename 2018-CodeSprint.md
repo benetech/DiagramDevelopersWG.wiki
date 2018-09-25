@@ -75,9 +75,8 @@ Next steps would be to take this idea and to try to implement something more cus
 -----------------
 
 ## Math Detective
-* Ron Ellis (Lead), Andrew Ringler, Mateus Teixeira
+* Ron Ellis (Lead), Andrew Ringler, Mateus Teixeira, Sujeeth Thirumalai, Miguel Juárez, Sean Hastings, with support from Neil Soiffer and Kartik Sawhney
 * [Math Detective GitHub Repo](https://github.com/diagram-codesprint/2018-math-detective-frontend)
-* [Math Detective Demo](https://diagram-codesprint.github.io/2018-math-detective-frontend/index.html)
 
 -----------------
 
