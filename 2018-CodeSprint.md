@@ -28,9 +28,11 @@ Assembling a collection of best practices examples for common interactions (may 
 
 ## Annotations
 * Doug Schepers (lead), Sina Bahram, Amanda Lannan, Irfan Ali, Evan Yamanishi
-* [Annotations GitHub Repo](https://github.com/diagram-codesprint/2018-annotations)
+* [Annotations GitHub Repo](https://github.com/diagram-codesprint/2018-nanotation)
 
 The goal is to make the Nanotation browser extension accessible, and to document the methodology and best practices, so other annotation software (especially Web-based systems) can easily follow suit.
+
+Provides a context menu item that lets you copy a link to a text selection. This link includes a custom query parameter (text) used by this extension. When that custom link is followed, the Nanotation extension decodes the text parameter and searches for that text; if it finds it, it highlights the selection text in the shared document and scrolls to the parent block element for the selection.
 
 -----------------
 
