@@ -15,21 +15,21 @@ Here is the agenda for our meeting:
 6. Community Member Corner (Tell us whats new an exciting in your corner of the world)
 
 
-# Discussion
+## Discussion
 
-## Next Years Code Sprint possibly connected with [Web4All](http://www.w4a.info/2019/) conference and hack-a-thon whose theme is Personalization.
-
-
-## Brief Update from Task Force Developer subgroups (Math, D&D, DataViz)
+### Next Years Code Sprint possibly connected with [Web4All](http://www.w4a.info/2019/) conference and hack-a-thon whose theme is Personalization.
 
 
-## Charter Review and WG Focus as we enter Year 4 of DIAGRAM. (Charles)
+### Brief Update from Task Force Developer subgroups (Math, D&D, DataViz)
 
 
-## What can we do about getting students with various disabilities to read math?  (Starting with the VI and LD, but moving on to other disabilities as well such as dyscalculia).
+### Charter Review and WG Focus as we enter Year 4 of DIAGRAM. (Charles)
 
 
-## What topics should we include in our survey for this year's DIAGRAM Report on technologies that will impact education and how this affects students with different learning needs.
+### What can we do about getting students with various disabilities to read math?  (Starting with the VI and LD, but moving on to other disabilities as well such as dyscalculia).
 
 
-## Community Member Corner (Tell us whats new an exciting in your corner of the world)
+### What topics should we include in our survey for this year's DIAGRAM Report on technologies that will impact education and how this affects students with different learning needs.
+
+
+### Community Member Corner (Tell us whats new an exciting in your corner of the world)
