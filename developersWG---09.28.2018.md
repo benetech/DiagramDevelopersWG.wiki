@@ -16,8 +16,8 @@ Here is the agenda for our meeting:
 
 
 ## Discussion
-Developers Working Group Meeting
-9.28.2018
+
+Here is a link to the [audio recording with auto generated transcript](https://benetech.zoom.us/recording/play/Gw_VlaS9_jnfO51gcjIEs5akG4tuCdAupmA9ypmpYvmi6kDFHYfTSitqHxmy9LSH?continueMode=true).
 Participants: Charles, Sina, Neil, Volker, Bruce, Alan, Amaya, Tara, Cary 
 
 Action Items:
