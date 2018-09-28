@@ -43,22 +43,22 @@ In the drag and drop meeting, it was decided that the analysis document and exam
 And the Accessible custom search is up now. The goal of it is for people to be able to search how to make their documents, websites, items, etc. accessible. Webaim and Mozilla need to be on there.  ARIA authoring practices would probably be good to include too. 
 
 Charter Review and WG Focus as we enter Year 4 of DIAGRAM.
-•	Identify as many areas as possible that currently limit access to educational materials for students with a variety of disabilities. Identification will focus on disabilities not traditionally associated with print disabilities such as cognitive and physical impairments.
-•	Identify areas in which software could be used to improve the accessibility of the materials for a variety of disabilities identified
-•	Identify as many as possible small code samples, widgets, or tools that will impact the accessibility of educational material for a variety of disabilities identified by providing guidance on how we could either develop the accessible piece needed or where one could look as a starting point
-The group feels like we are on the right track. Amazon is working on something I missed, and one of the person on the project is A friend of a friend of Sina
+* 	Identify as many areas as possible that currently limit access to educational materials for students with a variety of disabilities. Identification will focus on disabilities not traditionally associated with print disabilities such as cognitive and physical impairments.
+* 	Identify areas in which software could be used to improve the accessibility of the materials for a variety of disabilities identified
+* 	Identify as many as possible small code samples, widgets, or tools that will impact the accessibility of educational material for a variety of disabilities identified by providing guidance on how we could either develop the accessible piece needed or where one could look as a starting point
+The group feels like we are on the right track. Amazon is working on something I missed, and one of the people on the project is A friend of a friend of Sina
 
 What can we do about getting students with various disabilities to read math? (Starting with the VI and LD, but moving on to other disabilities as well such as dyscalculia).
 
-Time is the constraint. Might want to dive in to the coloration more on the next call. 
+Time is the constraint. Might want to dive into the coloration more on the next call. 
 Sina should be part of the math community. Charles will send him the information. 
 
 
-1.	What topics should we include in our survey for this year's DIAGRAM Report on technologies that will impact education and how this affects students with different learning needs?
+What topics should we include in our survey for this year's DIAGRAM Report on technologies that will impact education and how this affects students with different learning needs?
 
 Community Member Corner (Tell us what’s new and exciting in your corner of the world)
 
-Bruce’s team has been expanding ino LD/mild cognitive imparirments and it’s a group that could really benefit. Not just younger students, but older adults as well. Working on expanding the cognitive range where they can assist. 
+Bruce’s team has been expanding into LD/mild cognitive impairments and it’s a group that could really benefit. Not just younger students, but older adults as well. Working on expanding the cognitive range where they can assist. 
 
-Neil says thinking about workign memory and short term memory can be an issue with some people with LD. So that might be something to focus on. 
+Neil says thinking about working memory and short-term memory can be an issue with some people with LD. So that might be something to focus on. 
 Personalization will be key. 
