@@ -1,4 +1,4 @@
-# Developers Minutes July 31, 2018
+# Developers Minutes September 28, 2018
 
 # Participants
 Charles, Sina, Neil, Volker, Tara, Amaya, Alan, Bruce, Carry
