@@ -9,3 +9,4 @@
 * [[developersWG - 01.29.2018]]
 * [[developersWG - 07.31.2018]]
 * [[developersWG - 09.28.2018]]
+* [[developersWG - 12.06.2018]]
