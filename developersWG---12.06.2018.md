@@ -4,8 +4,11 @@
 Charles, Amaya, Neil, Doug, Jason, Volker, Cary, Richard, Sina, Jesse, Michael
 Regrets: Bruce
 
+# Audio Recording
+Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/_0SYXQkP4wlvMKExV1jhRbQbcP-9eytqDEwqSow2k0E) with auto-generated transcript
+
 # Agenda
-1. Projects that we could have a couple CS student Interns take on for a month in January.  Their CS experience includes Web-Dev in React, JavaScript, Java, Python, Swift/iOS, and AWS
+## Projects that we could have a couple CS student Interns take on for a month in January.  Their CS experience includes Web-Dev in React, JavaScript, Java, Python, Swift/iOS, and AWS
 
 Charles: DIAGRAM is going to have a couple CS intern in January. One of the projects they will work on is Benetech's Math Detective project. Which is where we take a scanned page, run it through a 3rd part program that determines if there is math on an image and if there is it will go through Math Pix, or a different one, engine, and convert it to MathML. And we are injecting that math back into an EPUB book.
 
@@ -49,9 +52,9 @@ Jesse: I'd like to talk to Emily about it. One month seems kind of tight for the
 
 Charles: yeah, it would be nice if we could get something where the onboarding is really short. 
 
-Michael: Onboarding is something we've been thinking about. I was just saying we need to think of some moduler stuff, so we'll get back to you. 
+Michael: Onboarding is something we've been thinking about. I was just saying we need to think of some modular stuff, so we'll get back to you. 
 
-2. 2019 Code Sprint - Personalization projects [Web4All](http://www.w4a.info/2019/) Conference (May 15-16)
+## 2019 Code Sprint - Personalization projects [Web4All](http://www.w4a.info/2019/) Conference (May 15-16)
 
 Charles: DIAGRAM is partnering up with the folks putting on the web4all conference to put on our 2019 code sprint which will be based on personalization. 
 
@@ -73,7 +76,7 @@ Charles: just one note, we aren't sure we will be able to have two and a half da
 
 Volker: It might be nice if a core group could do an initial set up or brainstorm. There is no time restriction at the Lighthouse. One other thing, there was a concerned raised because two days means the conference will be four days and SF is rather expensive. So that could potentially mean some people might not be there for the second day. So we might want to think about that in case there will be fewer people on the second day. 
 
-3. 2019 DIAGRAM F2F Demos by the WG (Feb 28, Mar 1)
+## 2019 DIAGRAM F2F Demos by the WG (Feb 28, Mar 1)
 
 Charles: Everyone should have gotten an email from Amaya about this to register. Osep will be there so it might be nice to have some demos of the work we've been working on. Does anything come to mind?
 
@@ -106,7 +109,7 @@ Charles: I'm thinking for the DIAGRAM report, I might that add in that informati
 Sina: the other person who might be very interesting for demo is Annika, Shawn Kane's student. 
 
 
-4. Code examples to add to the Code Repository 
+## Code examples to add to the Code Repository 
 
 Charles: We are at about 22 or 23 different examples right now. I only need to get to 25 to hit my goals, so FYI. 
 But seriously, if you have any code examples you would like to showcase I'm happy to put them in there and reference your work. The speech queuing thing would be nice to put in there.
@@ -115,10 +118,7 @@ Neil: I had my son and friend do an extension to all the browsers that took Wiki
 
 Charles: If it's opensource that would be great. I'd love to put that in. 
 
-5. Community Member Corner (Tell us whats new an exciting in your corner of the world)
-
-
-## Discussion
+## Community Member Corner (Tell us whats new an exciting in your corner of the world)
 
 Doug: Microsoft has decided to dump Edge HTML and start transitioning it over to using Chromium which is the browser that is used by Opera and Google for chrome. From what I understand, the Edge browser has not been great for accessibility. So I was wondering if anyone had an opinion on the implications of this for accessibility?
 
@@ -129,17 +129,6 @@ Sina: the mobile is Chromium. On Safari when you load Edge and Firefox it's chro
 Neil: Sina, you told me Edge went to a different model.
 
 Sina: this is less related to the engine and more about the software is architected. Screen readers behave the way malware does, which is they inject themselves in process. Because of security concerns that model is being pushed back on by browser vendors and manufacturers. So what that means is it will depend less on the engine and more on the Browser. 
-
-
-### Projects that we could have a couple CS student Interns take on for a month in January.  Their CS experience includes Web-Dev in React, JavaScript, Java, Python, Swift/iOS, and AWS
-
-
-### 2019 Code Sprint - Personalization projects [Web4All](http://www.w4a.info/2019/) Conference (May 15-16)
-
-### 2019 DIAGRAM F2F Demos by the WG (Feb 28, Mar 1)
-
-
-### Code examples to add to the Code Repository 
 
 
 ### Community Member Corner (Tell us whats new an exciting in your corner of the world)
