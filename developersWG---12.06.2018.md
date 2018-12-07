@@ -129,6 +129,3 @@ Sina: the mobile is Chromium. On Safari when you load Edge and Firefox it's chro
 Neil: Sina, you told me Edge went to a different model.
 
 Sina: this is less related to the engine and more about the software is architected. Screen readers behave the way malware does, which is they inject themselves in process. Because of security concerns that model is being pushed back on by browser vendors and manufacturers. So what that means is it will depend less on the engine and more on the Browser. 
-
-
-### Community Member Corner (Tell us whats new an exciting in your corner of the world)
