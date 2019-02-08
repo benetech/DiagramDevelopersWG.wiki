@@ -50,8 +50,8 @@ Sina (just for code sprint), Amaya, Charles, Neil (potentially for the code spri
 ### Who is going and would it make sense to set up any in person meetings then
 1. sina won't be there
 1. neil won't be there
-1. bruce won't be there
-1. jason will not be there
+1. bruce won't be there but has some students there
+1. jason will be there
 1. much of the PhET team will be there
 
 ## Dev. Community Corner
