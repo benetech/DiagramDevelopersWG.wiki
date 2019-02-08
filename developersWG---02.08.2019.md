@@ -58,3 +58,5 @@ Sina (just for code sprint), Amaya, Charles, Neil (potentially for the code spri
 
 ## Dev. Community Corner
 ### Anything new & Exciting in your worlds we should know about
+
+New disability/accessibility related emoji's were released although not all of them are accessible ironically.
