@@ -17,7 +17,7 @@ Sina (just for code sprint), Amaya, Charles, Neil (potentially for the code spri
 ### Which projects from the 2018 code sprint should we continue: 
 
 ### Any ideas for new projects considering the theme (Personalization) & improving Employment opportunities:  
-1. Jupiter notebook (asn open source web app that allows you to share web documents), which is a python based implementation interactive STEM documents, but has mapping for other languages now. 
+1. [Jupiter notebook](https://jupyter.org) (an open source web app that allows you to share web documents), which is a python based implementation interactive STEM documents, but has mapping for other languages now. 
 1. how personalization can be done on the web that would go inside an EPUB
 1. making a plastic housed series of buttons to allow someone with severe mobility and dexterity issues to be able to type fast, or at least a decent rate
 
