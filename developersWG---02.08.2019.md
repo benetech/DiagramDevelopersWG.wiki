@@ -45,6 +45,8 @@ Sina (just for code sprint), Amaya, Charles, Neil (potentially for the code spri
 1. a score so you know which ones need to be interveened upon. Language deteciton is a solved problem. Image recognition for the applicsation possibly less so. Could look at caption allignment in video. 
 1. time consuming thing is varifying that the alt. text isn't just there but relevent to the image. If you had an image classifyer, you could potentially use those thigns to check the alt. text to see if it's mentioned and then asign some probability to check if the alt text is giving meaningful information. 
 1. A bunuch of tempaltes on how people should describe images and maybe a way to match up what was done
+1. not just a wuestion of providing descriptions and names for objects, but filtering information so you're providing information about whast is salient
+
 
 ## CSUN (Charles will be there on Wednesday & Thursday March 13/14th)
 ### Who is going and would it make sense to set up any in person meetings then
@@ -56,4 +58,3 @@ Sina (just for code sprint), Amaya, Charles, Neil (potentially for the code spri
 
 ## Dev. Community Corner
 ### Anything new & Exciting in your worlds we should know about
-1. not just a wuestion of providing descriptions and names for objects, but filtering information so you're providing information about whast is salient
