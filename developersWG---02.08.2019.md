@@ -4,7 +4,7 @@
 Charles, Amaya, John, Sina, Tara, Michael, Neil, Cary, Glinda, Jason, Volker, Jesse
 
 # Audio Recording
-Here is a [link to the audio recording]() with auto-generated transcript
+Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/28RfAZOd-a3dr9mSkoo1KruDmYlg-1iStHpfJKiTF1CwIumekTziMw) with auto-generated transcript
 
 # Agenda / Discussion
 
@@ -36,7 +36,7 @@ Sina (just for code sprint), Amaya, Charles, Neil (potentially for the code spri
 1. will be showing the work we've done on accessible math and extended image desriptions with reading systems testing
 1. ACE and GCA
 
-### What this WG wants to accomplish by the end of this award (Aug 2020). Here is our current Developer’s Charter.
+### What this WG wants to accomplish by the end of this award (Aug 2020). Here is our current [Developer’s Charter](https://github.com/benetech/DiagramDevelopersWG/wiki/Charter).
 * moved to discuss next meeting
 * clarification on nuance in the chsarter where it mentions dyslexia
 
