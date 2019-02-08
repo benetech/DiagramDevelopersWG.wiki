@@ -1,7 +1,7 @@
 # Developers Minutes February 08, 2019
 
 # Participants
-Charles, Amaya, John, Sina, Tara, Michael, Neil, Cary, Glinda, Jason, Volker, Jesse
+Charles, Amaya, John, Sina, Tara, Michael, Neil, Cary, Glinda, Jason, Volker, Jesse, Bruce, Richard
 
 # Audio Recording
 Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/28RfAZOd-a3dr9mSkoo1KruDmYlg-1iStHpfJKiTF1CwIumekTziMw) with auto-generated transcript
