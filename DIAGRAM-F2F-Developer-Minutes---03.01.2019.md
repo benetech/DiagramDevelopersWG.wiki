@@ -1,3 +1,5 @@
+Developers WG Recap – We talked about ideas for the next year or so and got some great ideas. Neil took notes on and we will flesh out. We put together some interest on working on those over a series of calls over the next year to do prototyping or trying to identify the gaps so those are well understood for other groups to proceed on iteration. 
+
 Potential tools to do in final year:
 
 Doug: detail ARIA and SVG interactions because of recent regressions
@@ -84,4 +86,3 @@ Keymapping.js (express one keyboard mapping)
 * ASL over AR
 * Smart Headphones IMU (as you turn your head will give a 3D audio experience)
 * Avatar to help convey visual information 
-
