@@ -1,7 +1,7 @@
 # Developers Minutes April 16, 2019
 
 # Participants
-Charles,
+Charles, Sina, Jason, Volker, Evan
 
 # Audio Recording
 Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/zKRzDj7y0OYYTVNkaCOZiYgm5ADjTwhKZPSfyFWKbi-wIumekTziMw) with auto-generated transcript
