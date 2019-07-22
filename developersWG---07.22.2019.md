@@ -10,7 +10,7 @@ Here is a [link to the audio recording]() with auto-generated transcript
 
 Agenda
 ## Code Sprint Recap [15 minutes Charles / Sina / Evan]
-### Zoom Recording of the Hackathon projects
+### [Zoom Recording of the Hackathon](https://benetech.zoom.us/recording/share/EDB0Pi3w4KifoClX9WSr0LbV98eehmNqI-OaGpIyIkqwIumekTziMw?startTime=1558044061000) projects
 ### JupyterLab/Phosphor
 ### Accessibility Conformance Testing
 ### Extended Image Descriptions
