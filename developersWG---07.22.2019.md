@@ -13,16 +13,18 @@ Agenda
 ### [Zoom Recording of the Hackathon](https://benetech.zoom.us/recording/share/EDB0Pi3w4KifoClX9WSr0LbV98eehmNqI-OaGpIyIkqwIumekTziMw?startTime=1558044061000) projects
 ### JupyterLab/Phosphor
 [Phosphor Github](https://github.com/diagram-codesprint/phosphor)
-[JupyterLab Github](https://github.com/diagram-codesprint/jupyterlab)
 
+[JupyterLab Github](https://github.com/diagram-codesprint/jupyterlab)
 
 ### Accessibility Conformance Testing
 ### Extended Image Descriptions
 [Extended Image Descriptions Github](https://github.com/diagram-codesprint/ExtendedImageDescriptions)
+
 [Extended Image Descriptions Demo](https://diagram-codesprint.github.io/ExtendedImageDescriptions/examples/examples.html)
 
 ### Accessible Code Repository
 [Code Repo Github](https://github.com/benetech/Accessible-Interactives)
+
 [Code Repo Live Page](https://benetech.github.io/Accessible-Interactives/)
 	
 ## DIAGRAM Report Update [5 minutes - Charles]
