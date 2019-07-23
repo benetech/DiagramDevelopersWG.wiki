@@ -4,7 +4,7 @@
 Charles, Bruce WALKER, SINA BAHRAM, ALAN HARNUM, MATT Nupen, Evan Yamanishi, Jesse Greenberg, Glinda Hill, Jason White, Michael Kauzmann, Jesse Beach and Neil Soiffer
 
 # Audio Recording
-Here is a [link to the audio recording]() with auto-generated transcript
+Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/hK4eTg5jCvvnwn1nPcNc4J1GwSFboQbnyLpO2AaFQdGwIumekTziMw) with auto-generated transcript
 
 # Agenda / Discussion
 
