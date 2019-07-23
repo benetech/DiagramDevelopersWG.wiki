@@ -101,7 +101,7 @@ Charles:
 
 Sina: you mentioned cognitive disabilities, to that end, what is the current status of some of the side projects that Benetefh has been talking about, like the AI project with Microsoft?
 
-Charles: We just had a nice meeting, we had some interns this summer that have been working on Math detective which detects images that contain math and sends it to MathPix. > **There was a pilot study that we did.** And eventually, add it into Bookshare. So that is moving along so we are excited about that. Another part of that project was ASCI math and being able to recognize that and convert it to mathML.
+Charles: We just had a nice meeting, we had some interns this summer that have been working on Math detective which detects images that contain math and sends it to MathPix, after we manipulate the image size, color etc to get the best result. There was a pilot study that we did where we detected the math images, converted it to mathML and replaced the images of the math with mathML and had folks test the results in a web browser with AT. Eventually we will add this into Bookshare once we are happy with the results. So that is moving along so we are excited about that. Another part of that project was ASCII math and being able to recognize that and convert it to mathML.
 
 Matt: we've been working a lot on the assignment flow process in mathshare. e have a new website that will be at mathshare.diagram.org. We have google sign in, google classroom integration, a dashboard where students and teachers can find the problems they've worked on an will add sign in for Microsoft and canvas. Then we will add in some more accessibility features like being able to embed videos into the top of the problem sets. But our big focus is to get it ready for how students and teacher would expect it to be at the beginning of the school year.
 
@@ -136,4 +136,16 @@ Sina: I don't think the POS is where you will find difficulties. The mapping of 
 
 ## Community Shoutouts (what is on your radars we should know about) [10 minutes]
 
-Jesse Beach: I'm working with a woman named Irene who is putting together the first accessibility themes conference in Africa. It will take place in Nairobi. She is trying to put together a hackathon with developers with disabilities in Kenya along with people are interested in the space. And as details emerge I want to share details to see if anyone is interested in participating. 
+Jason: I was at the XR access symposium took place in New York City last week. It was successful, bringing together, researchers and practitioners standards developers in a discussion, how to make augmented and virtual reality more accessible. I'm involved in some W3C activities sort of touching on that, at the moment, as well as issues of accessible real time. And it's quite clear that educational applications of some of these technologies are definitely on the way I read about one fairly recently that was using immersive virtual environment for language learning with artificial intelligence doing speech and gesture recognition, so Educational applications are definitely coming.
+
+Jesse Beach: I'm working with a woman named Irene who is putting together the first accessibility themes conference in Africa next March. It will take place in Nairobi. She is trying to put together a hackathon with developers with disabilities in Kenya along with people are interested in the space. And as details emerge I want to share details to see if anyone is interested in participating. 
+
+Bruce: That's great. I'll just jump in and say, Irene and I've been working together for 10 years And fully support this effort. I'll be going and encouraged diagram to to look at this as a legit.
+
+Jesse: I'll have some documentation about the conference, probably in like a week or two. She's just getting it all finalized. Great.
+
+Sina: We can also talk about some things they synchronously over email or possibly over Slack.
+
+<discussed the option of using Slack, but thought it may be too much of learning curve for some and is not 100% accessible>
+
+Charles: Then will just continue this discussion on 5th year work for this group in email.
