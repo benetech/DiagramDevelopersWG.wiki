@@ -22,7 +22,7 @@ Sina: If we are going to take an inclusive design having an EPUB in addition to 
 Charles: As part of our last DIAGRAM report, I may do a single EPUB that includes all of our chapters done over the years and bring it in to Bookshare. 
 
 
-## Blocly Demo by Lauren Milne 
+## Block4All Demo by Lauren Milne 
 Demo of the app the Lauren and Richard created. It's a native iOS APP. It controls a dash robot. It mirrors traditional block-based languages. The learning curve for using the APP is small because it uses the built-in voice over. 
 
 Sina: a few areas were missing ordinality. Every time there is a context switch, I'm wondering here, on the repeat constructs, it seems like that can be done by mapping the action to the rotor, so you wouldn't have to leave the context of the block itself while manipulating it, so it doesn't cause two different working memory operations, and I think that would streamline the manipulation of the box.
