@@ -8,7 +8,7 @@ Here is a [link to the audio recording]() with auto-generated transcript
 
 # Agenda / Discussion
 
-Agenda
+
 ## DIAGRAM Report (Overview of the chapters and the Accessibility / Responsiveness) [10 min]
 
 
