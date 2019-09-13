@@ -62,7 +62,7 @@ Charles: yes Matt.
 
 Richard: I just wanted to mention that the Assets conference is in October so it would be great if he could go. 
 
-Evan: My colleague, our media accessibility specialist is leaving, so if anyone knows anyone looking for a junior-level position to be the subject matter expert consulting with our teams on accessibility. It would probably be well suited for someone about a year out of college. I will send the job posting to the list. f
+Evan: My colleague, our media accessibility specialist is leaving, so if anyone knows anyone looking for a junior-level position to be the subject matter expert consulting with our teams on accessibility. It would probably be well suited for someone about a year out of college. I will send the job posting to the list. 
 
 
 
