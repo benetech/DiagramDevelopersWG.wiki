@@ -49,7 +49,7 @@ Glinda: I would say always look for external funding. we have not had an increas
 
 3. Extended Image Descriptions Library tool that Benetech and W.W.Norton is working on (continuation from the DIAGRAM Code Sprint) (we have a CSUN presentation accepted on this topic.)
 
-...
+... (Charles had to step away - missing notes)
 
 Sina: idea of preferences (progressive enhancement) opposed to graceful degradation.  anyone can choose to enable some options, visually show image descriptions.  what's the feeling response to that by publishers.
 
