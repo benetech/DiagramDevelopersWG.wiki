@@ -4,9 +4,8 @@ December 02, 2019
 ## Participants
 
 ## Agenda
-1. Introduction of KP
 
-2. The Jupyter Lab Accessibility Workshop that there is a call for proposals due by December 15th. Where we might want to propose a 2-4 day workshop on improving their accessibility.
+### 1. The Jupyter Lab Accessibility Workshop that there is a call for proposals due by December 15th. Where we might want to propose a 2-4 day workshop on improving their accessibility.
 
 https://github.com/jupyter/accessibility/issues/11
 These workshops are paid by Juypter, we as a community want to put in an accessibility.
@@ -47,7 +46,7 @@ Glinda: I would say always look for external funding. we have not had an increas
 
 
 
-3. Extended Image Descriptions Library tool that Benetech and W.W.Norton is working on (continuation from the DIAGRAM Code Sprint) (we have a CSUN presentation accepted on this topic.)
+### 2. Extended Image Descriptions Library tool that Benetech and W.W.Norton is working on (continuation from the DIAGRAM Code Sprint) (we have a CSUN presentation accepted on this topic.)
 
 ... (Charles had to step away - missing notes)
 
