@@ -15,7 +15,7 @@ April 21, 2020
 * Volker Sorge
 * Tara Courchaine
 * Richard Ladner
-* Michael
+* Michael Kauzmann
 
 ## Agenda
 
