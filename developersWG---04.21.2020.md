@@ -26,6 +26,7 @@ April 21, 2020
 ## Zoom Recording
 
 [Zoom Recording with automated Transcript](https://benetech.zoom.us/rec/share/38BPDu7f80xOSM-T-XP5QK8mMJb7T6a80SRM_6FYyk6ct9CneWtjji43CK_-cUdM)
+
 Password: 8C$$8BU2
 
 # Zoom Conference Security/Privacy Alternatives which are Accessible
